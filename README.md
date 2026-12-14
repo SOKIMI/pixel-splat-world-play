@@ -2,7 +2,7 @@
 
 [打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.1/Pixel-Splat-World-0.4.3-preview.1-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
 
-单击卡面，走进一张插画。去雨夜的唱片店放一张黑胶，或在工作室的红沙发上抱一会儿小乌贼。六个世界都可以直接在网页试玩。拖动画面转动镜头，WASD 或方向键走动，E 互动。
+单击卡面，走进插画或照片里的世界。去雨夜的唱片店放一张黑胶，或在工作室的红沙发上抱一会儿小乌贼。五个世界都可以直接在网页试玩。拖动画面转动镜头，WASD 或方向键走动，E 互动。
 
 ## 用自己的 Codex 搭建世界
 

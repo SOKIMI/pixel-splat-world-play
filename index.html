@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'; connect-src 'self' blob: data:"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>世界卡册 · Pixel Splat World</title><link rel="stylesheet" href="./cards.css">
+<link rel="stylesheet" href="./album.css"><link rel="stylesheet" href="./illustration/album.css"><link rel="stylesheet" href="./illustration/stars.css">
+<script>if(new URLSearchParams(location.search).has("pullout")){const e=document.createElement("style");e.id="album-transfer",e.textContent="@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}",document.head.append(e)}
+</script>
+<link rel="stylesheet" href="./welcome.css"><body data-studio data-player="browser">
+
+<header>
+  <strong><svg viewBox="0 0 30 30" width="30" aria-hidden="true"><path fill="#90f7d4" d="M2 10h5V5h6V1h5v4h6v5h5v11h-6v5h-6v3h-5v-4H6v-5H2z"/><path fill="#25879c" d="M2 11h5v3h6v11H6v-5H2z"/><path fill="#34c4af" d="M17 14h6v-3h6v10h-6v5h-6z"/><path fill="#11223d" d="M10 7h10v3H10z"/></svg>PIXEL SPLAT<span>WORLD</span></strong>
+  <nav><button id="worlds" aria-current="page">世界</button><button id="people">角色</button><button id="items">收藏</button></nav>
+  <button id="new">＋ 新世界</button>
+</header>
+<main>
+  <div id="serial"></div>
+  <section id="shelf" aria-label="世界卡片">
+    <button id="prev" class="side" aria-label="上一个世界"><img alt=""><b></b></button>
+    <button id="next" class="side" aria-label="下一个世界"><img alt=""><b></b></button>
+    <div id="card">
+      <i class="edge west"></i><i class="edge east"></i><i class="edge north"></i><i class="edge south"></i>
+      <div id="paper"><img id="art" draggable="false" alt=""></div>
+      <div id="portal"><div id="screen"></div><span id="loading" role="status">正在展开世界…</span></div>
+    </div>
+    <button id="hit" aria-label="拖动旋转"></button>
+  </section>
+  <section id="caption">
+    <button class="arrow" id="left" aria-label="上一张">‹</button>
+    <div><h1 id="name"></h1><p id="sub"></p></div>
+    <button class="arrow" id="right" aria-label="下一张">›</button>
+  </section>
+  <div id="actions">
+    <button id="reverse" hidden>↶ 原画</button>
+    <button id="go">拖动旋转</button>
+    <button id="share" title="导出世界名片" aria-label="导出世界名片"><svg width="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 16V2m-6 6 6-6 6 6M4 13v8h16v-8"/></svg></button>
+  </div>
+</main>
+<footer><a id="shelf-trail" href="./play.html?scene=playable&amp;journey=1">无限探索 ↗</a><span id="tips">点旁卡切换世界</span><span id="count"></span></footer>
+<dialog><button id="close" aria-label="关闭">×</button><h2></h2><div id="panel"></div></dialog>
+<script type="module" src="./cards.js"></script></body></html>

@@ -1,4 +1,4 @@
-Pixel Splat World · 0.4.3-preview.1
+Pixel Splat World · 0.4.3-preview.2
 
 Game software
 
@@ -164,6 +164,10 @@ https://kenney.nl/assets/impact-sounds
 Quaternius · Universal Animation Library 1 & 2 · CC0, adapted animation data
 https://quaternius.com/packs/universalanimationlibrary.html
 https://quaternius.com/packs/universalanimationlibrary2.html
+
+Mesh2Motion · CC0, adapted humanoid animation data
+https://mesh2motion.org/
+https://github.com/Mesh2Motion/mesh2motion-app/blob/main/LICENSE-CC0.MD
 
 Original demo score and interface sounds · Pixel Splat World. Character models converted into playable point clouds using Hunyuan 3D and Meshy. No source meshes or third-party account credentials are included.
 

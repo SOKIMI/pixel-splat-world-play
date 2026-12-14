@@ -1,8 +1,14 @@
 # Pixel Splat World
 
-[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.1/Pixel-Splat-World-0.4.3-preview.1-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
+[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.2/Pixel-Splat-World-0.4.3-preview.2-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
 
 单击卡面，走进插画或照片里的世界。去雨夜的唱片店放一张黑胶，或在工作室的红沙发上抱一会儿小乌贼。五个世界都可以直接在网页试玩。拖动画面转动镜头，WASD 或方向键走动，E 互动。
+
+## 邀请一位朋友
+
+进入「深夜工作室」，点「一起玩」→「复制邀请链接」。保持页面打开，把链接私下发给一位朋友。朋友用浏览器打开就能走进来，不需要下载或登录。进房后可以直接点「招手」，或者在下方输入「先敬礼，再鼓掌」。点「动作」能看到动作库，还可以把喜欢的组合留在本机。
+
+房主结束房间后，邀请随即失效。每间房最多两人，最长一小时。拿到链接的人都可以占用来客位。仅同步临时角色、位置和动作。家具、个人创作和存档各自保留，聊天、原图和登录信息不会传给朋友或房间服务。联机需要双方能连接到 Cloudflare。
 
 ## 用自己的 Codex 搭建世界
 
@@ -11,10 +17,11 @@
 3. 点「连接我的 Codex」。选一张插画，或用一句话让 Codex 起稿。看完原画，选一个亮着的世界大小，点「一起搭建」。
 4. 翻开新卡。启动窗口还在时，可以从卡册直接回到本机创作版。下次用同一个浏览器档案继续玩。
 
-没有跳转时，点「复制任务」并粘贴到 Codex。也可以展开「手动下载与其他选项」，完整解压后双击 `Play.cmd`。游戏会在浏览器里打开，请保留启动窗口。
+如果旧版还在运行，请先关掉旧版的启动窗口。没有跳转时，点「复制任务」并粘贴到 Codex。也可以展开「手动下载与其他选项」，完整解压后双击 `Play.cmd`。游戏会在浏览器里打开，请保留启动窗口。
 
 ## 关于隐私和用量
 
+- 现成动作由游戏在设备上播放。仅在创作版找不到合适动作时，才会提供「让 Codex 试编」。点它会使用自己的 Codex 额度，目前只支持原地身体动作。
 - 网页可以直接玩。启动按钮使用 [Codex 深层链接](https://learn.chatgpt.com/docs/reference/commands#deep-links) 预填一段固定的任务，不会替你发送。发送会使用 Codex 额度。也可选择手动下载。
 - 创作在你自己的电脑上启动，游戏不需要你的密码或 API 密钥。启动任务只使用固定发布包和对应的 SHA-256，不包含选图或聊天内容。
 - 点「连接我的 Codex」会请求账号累计用量来展示星尘。跳过同步也可以从 1 Block 开始。

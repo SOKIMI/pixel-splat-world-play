@@ -1,12 +1,12 @@
 # Pixel Splat World
 
-[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.2/Pixel-Splat-World-0.4.3-preview.2-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
+[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.3/Pixel-Splat-World-0.4.3-preview.3-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
 
 单击卡面，走进插画或照片里的世界。去雨夜的唱片店放一张黑胶，或在工作室的红沙发上抱一会儿小乌贼。五个世界都可以直接在网页试玩。拖动画面转动镜头，WASD 或方向键走动，E 互动。
 
 ## 邀请一位朋友
 
-进入「深夜工作室」，点「一起玩」→「复制邀请链接」。保持页面打开，把链接私下发给一位朋友。朋友用浏览器打开就能走进来，不需要下载或登录。进房后可以直接点「招手」，或者在下方输入「先敬礼，再鼓掌」。点「动作」能看到动作库，还可以把喜欢的组合留在本机。
+进入「深夜工作室」，点「一起玩」→「复制邀请链接」。保持页面打开，把链接私下发给一位朋友。朋友用浏览器打开就能走进来，不需要下载或登录。见面后点「打招呼」，或直接在底部说「带朋友看看收藏」「喝口水，再去沙发上抱抱枕」。方向键和 WASD 随时接管。
 
 房主结束房间后，邀请随即失效。每间房最多两人，最长一小时。拿到链接的人都可以占用来客位。仅同步临时角色、位置和动作。家具、个人创作和存档各自保留，聊天、原图和登录信息不会传给朋友或房间服务。联机需要双方能连接到 Cloudflare。
 
@@ -19,9 +19,15 @@
 
 如果旧版还在运行，请先关掉旧版的启动窗口。没有跳转时，点「复制任务」并粘贴到 Codex。也可以展开「手动下载与其他选项」，完整解压后双击 `Play.cmd`。游戏会在浏览器里打开，请保留启动窗口。
 
+## 更新 Windows 创作版
+
+在[网页卡册](https://sokimi.github.io/pixel-splat-world-play/)点「更新」，在 Codex 里检查新对话并确认发送。Codex 会下载并核对这个版本，再启动包里的 `Update.cmd`。如果之前的启动窗口还开着，保存进度并关掉旧窗口，新版会继续启动。只来网页玩时刷新即可。
+
+今后从下载目录里的 `PSW-Player\Play.cmd` 打开已验证的版本。不同版本分开保存，更新只切换这个启动入口。原存档仍在同一台电脑和浏览器的本机来源中。需要回退时先关掉当前版本，再用旧版目录里的 `Play.cmd`。手动下载者可以继续单独解压并双击 `Play.cmd`。
+
 ## 关于隐私和用量
 
-- 现成动作由游戏在设备上播放。仅在创作版找不到合适动作时，才会提供「让 Codex 试编」。点它会使用自己的 Codex 额度，目前只支持原地身体动作。
+- 走动、问候和已知的房间互动在本机完成。想和伙伴聊天或用自己的插画创作，请在 Windows 创作版开房，朋友用网页加入即可。
 - 网页可以直接玩。启动按钮使用 [Codex 深层链接](https://learn.chatgpt.com/docs/reference/commands#deep-links) 预填一段固定的任务，不会替你发送。发送会使用 Codex 额度。也可选择手动下载。
 - 创作在你自己的电脑上启动，游戏不需要你的密码或 API 密钥。启动任务只使用固定发布包和对应的 SHA-256，不包含选图或聊天内容。
 - 点「连接我的 Codex」会请求账号累计用量来展示星尘。跳过同步也可以从 1 Block 开始。

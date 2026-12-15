@@ -1,1 +1,2 @@
-8c3b22760a75b88a82dddfd1d1707d13e5fe2d671c33b4345902342f0904ff43  Pixel-Splat-Link.exe
+83540d0d2c6186c0060acdd6a3bffd288a070efb8e5c436d80628cb4dfdb10fa  Pixel-Splat-Link.exe
+22914b0d4acdc4a4051844d1e5c5129b6e92964d8896d83f60d932af0ef8f236  Pixel-Splat-Link-Mac.command

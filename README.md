@@ -1,6 +1,6 @@
 # Pixel Splat World
 
-[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [Mac 连接试用](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.5/Pixel-Splat-Link-Mac.command) · [Windows 连接](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.5/Pixel-Splat-Link.exe) · [核对 SHA-256](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.5/SHA256SUMS.txt)
+[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [Mac 连接试用](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.6/Pixel-Splat-Link-Mac.command) · [Windows 连接](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.5/Pixel-Splat-Link.exe) · [核对 SHA-256](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.6/SHA256SUMS.txt)
 
 用支持 WebGL 2 的浏览器打开网址就能玩。初始卡册里有 Lofi 小屋、潮流鸟居、浮空船坞和深夜工作室。加载时可以轻拖卡片，等细条走完，单击进入。拖动画面转动镜头，WASD 或方向键走动，E 互动。
 
@@ -10,7 +10,7 @@
 2. 在本机卡册点「连接我的 Codex」，检查读图、绘图和建模工具。拖入一张有权使用的插画。先看预览，确认制作后才会让 Codex 在线处理。
 3. 要继续玩以前的世界，点网页的「接回存档」。之前的连接还开着时，请保存进度并关闭旧窗口。用原来的电脑、浏览器和用户配置打开[本机卡册](http://127.0.0.1:14266/?resume=1)。请保留浏览器站点数据。公开网页和本机卡册分别保存，电脑间没有云同步。
 
-**Mac 试用**使用 566 KB 的终端脚本，优先查找 Codex 自带的 Node，其次检查已有的 Node 20 及以上版本。缺少运行环境时会停止，不会自动安装。试用期间建议保留终端窗口，制作完成后按 Control+C 断开。尚未覆盖所有 Mac 机型和桌面应用版本。
+**Mac 试用**使用 567 KB 的终端脚本，优先查找 Codex 自带的 Node，其次检查已有的 Node 20 及以上版本。缺少运行环境时会停止，不会自动安装。试用期间建议保留终端窗口，制作完成后按 Control+C 断开。尚未覆盖所有 Mac 机型和桌面应用版本。
 
 **Windows x64** 使用 520 KB 的免安装连接文件。原来的本机卡册、角色和进度继续使用。找不到旧卡时，请将本机地址复制到上次使用的浏览器配置中。
 

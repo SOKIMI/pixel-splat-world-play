@@ -1,20 +1,20 @@
 # Pixel Splat World
 
-[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [Windows x64 轻量连接](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.4-preview.1/Pixel-Splat-Link-0.4.4-preview.1-win-x64.exe) · [核对 SHA-256](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.4-preview.1/SHA256SUMS.txt)
+[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [Windows x64 轻量连接](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.4/Pixel-Splat-Link.exe) · [核对 SHA-256](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.4/SHA256SUMS.txt)
 
-打开网页就能玩。选一张卡，等下方的细条走完，单击进入。拖动画面转动镜头，WASD 或方向键走动，E 互动。试试去雨夜的唱片店放一张黑胶，或去工作室的红沙发抱一会儿小乌贼。
+在支持 WebGL 2 的浏览器打开网页就能玩。卡册里有 Lofi 小屋、潮流鸟居、浮空船坞和深夜工作室。加载时可以轻拖卡片，等细条走完，单击进入。拖动画面转动镜头，WASD 或方向键走动，E 互动。
 
-## 已经用过 Windows 创作版？
+## 接回本机存档
 
 1. 在旧版里保存进度，完成正在制作的任务，然后关闭旧版启动窗口。保留原来的文件。
-2. 用以前玩游戏的浏览器和同一份个人资料打开[原来的网址](https://sokimi.github.io/pixel-splat-world-play/)，点「更新到轻量版」。检查 Codex 打开的任务后确认发送。没有跳转时，点「复制任务」，粘贴到自己的 Codex 新对话里。
+2. 用以前玩游戏的浏览器和同一份个人资料打开[原来的网址](https://sokimi.github.io/pixel-splat-world-play/)，点「接回存档」。检查 Codex 打开的任务后确认发送。没有跳转时，点「复制任务」，粘贴到自己的 Codex 新对话里。
 3. 轻量连接启动后，打开[本机卡册](http://127.0.0.1:14266/?resume=1)。上次的世界、角色和游戏进度会从同一个浏览器存档读取。若没看到旧卡，请把本机地址复制到以前玩游戏的浏览器和个人资料里，检查是否使用了隐私窗口。不要清除站点数据。
 
-连接器是一个 505 KB 的 Windows x64 文件。不需要解压、安装服务或修改旧启动器。也可直接下载，核对后双击。若系统阻止运行，请停止，仍可在网页试玩。连接窗口可最小化。关闭窗口前请让制作任务完成。下次双击下载的文件即可。旧版独有的未完成任务、对话和共创流程保留在旧版。要切回时，先退出轻量连接再双击原来的 `Play.cmd`。[原 Windows 完整版备用下载](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.4/Pixel-Splat-World-0.4.3-preview.4-win-x64.zip)
+连接器是一个 504 KB 的 Windows x64 文件。不需要解压、安装服务或修改旧启动器。也可直接下载，核对后双击。若系统阻止运行，请停止，仍可在网页试玩。连接窗口可最小化。关闭窗口前请让制作任务完成。下次双击下载的文件即可。
 
 ## 用一张画创造世界
 
-在 Windows 电脑登录桌面 [Codex](https://developers.openai.com/codex/app/)。网页点「用 Codex 创造」，检查任务后确认发送。轻量连接就绪后，在「把画变成世界」里连接 Codex，拖入一张有权使用的图片。选图后先预览，确认才开始制作。从本机卡册进入时，点右上角的「＋」按钮。
+本机连接目前支持 Windows x64。Mac 用户可直接在网页玩和接受邀请。在 Windows 电脑登录桌面 [Codex](https://developers.openai.com/codex/app/)。网页点「用 Codex 创造」，检查任务后确认发送。轻量连接就绪后，在「把画变成世界」里连接 Codex，拖入一张有权使用的图片。选图后先预览，确认才开始制作。从本机卡册进入时，点右上角的「＋」按钮。
 
 - 「只做场景」在线读图一次，搭出一块可探索的世界。
 - 「生成世界和主角」先读图一次。画中有一位明确的成年主角时，用同一张图再在线绘制一张全身设定图。人物不明确时先留场景。角色在本机建模、修复、绑定，随这张卡保存。

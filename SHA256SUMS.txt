@@ -1,2 +1,1 @@
-9559a0a26f31f4b78d0dd6daa2636d03fc6cfa9bede73a80057d0c507254cdad  Pixel-Splat-Link-0.4.4-preview.1-win-x64.exe
-32ef835bce7e635a16d0f44a8267feb9b899438ab875ad92205390589eee9c37  Pixel-Splat-World-0.4.3-preview.4-win-x64.zip
+8c3b22760a75b88a82dddfd1d1707d13e5fe2d671c33b4345902342f0904ff43  Pixel-Splat-Link.exe

@@ -1,8 +1,14 @@
 # Pixel Splat World
 
-[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [Mac 连接试用](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.8/Pixel-Splat-Link-Mac.command) · [Windows 连接](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.8/Pixel-Splat-Link.exe) · [核对 SHA-256](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.8/SHA256SUMS.txt)
+[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [Mac 连接试用](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.9/Pixel-Splat-Link-Mac.command) · [Windows 连接](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.9/Pixel-Splat-Link.exe) · [核对 SHA-256](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.9/SHA256SUMS.txt)
 
 用支持 WebGL 2 的浏览器打开网址就能玩。初始卡册里有 Lofi 小屋、潮流鸟居、浮空船坞和深夜工作室。加载时可以轻拖卡片，等细条走完，单击进入。拖动画面转动镜头，WASD 或方向键走动，E 互动。
+
+## 选择主角
+
+在卡册点「角色」。第一项「跟随场景」会让每张卡使用原来的角色。点选一位角色后，勾选立即生效，换卡或重开仍由这位主角出场。拖动全身像可以转身。左右或上下方向键也能切换选项。
+
+用图片制作和导入文件的入口都在名单下方。新角色有正面设定图时，本机可保留一张小头像。旧文件缺少设定图时显示像素角色。角色选择保存在当前浏览器中，网页和本机卡册分开记录。朋友来访用临时公共角色，不传你的私人模型和头像。
 
 ## 连接自己的 Codex
 
@@ -10,9 +16,9 @@
 2. 在本机卡册选「连接并点亮星尘」或「只连接」。只连接不查用量。也可以稍后点卡册右上角的星星，手动同步。拖入一张有权使用的插画，确认制作后才会让 Codex 在线处理。
 3. 回到以前的世界，点网页的「接回存档」。连接还在运行时，先用原电脑和浏览器配置直接打开[本机卡册](http://127.0.0.1:14266/?resume=1)。首次使用、连接已关闭或需要升级时才确认启动任务。升级前先保存进度、退出旧连接。保留浏览器站点数据。公开网页和本机卡册分开保存，电脑之间没有云同步。
 
-**Mac 试用**使用 596 KB 的终端脚本，优先查找 Codex 自带的 Node，其次检查已有的 Node 20 及以上版本。缺少运行环境时会停止，不会自动安装。试用期间建议保留终端窗口，制作完成后按 Control+C 断开。尚未覆盖所有 Mac 机型和桌面应用版本。
+**Mac 试用**使用 622 KB 的终端脚本，优先查找 Codex 自带的 Node，其次检查已有的 Node 20 及以上版本。缺少运行环境时会停止，不会自动安装。试用期间建议保留终端窗口，制作完成后按 Control+C 断开。尚未覆盖所有 Mac 机型和桌面应用版本。
 
-**Windows x64** 使用 543 KB 的免安装连接文件。原来的本机卡册、角色和进度继续使用。找不到旧卡时，请将本机地址复制到上次使用的浏览器配置中。
+**Windows x64** 使用 562 KB 的免安装连接文件。原来的本机卡册、角色和进度继续使用。找不到旧卡时，请将本机地址复制到上次使用的浏览器配置中。
 
 文件只从本发布仓获取。系统阻止运行或文件校验失败时，请停止，仍可在网页直接玩。
 

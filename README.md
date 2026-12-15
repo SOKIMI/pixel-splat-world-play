@@ -1,8 +1,18 @@
 # Pixel Splat World
 
-[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.3/Pixel-Splat-World-0.4.3-preview.3-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
+[打开试玩卡册](https://sokimi.github.io/pixel-splat-world-play/) · [下载 Windows x64 创作版](https://github.com/SOKIMI/pixel-splat-world-play/releases/download/v0.4.3-preview.4/Pixel-Splat-World-0.4.3-preview.4-win-x64.zip) · [核对 SHA-256](https://sokimi.github.io/pixel-splat-world-play/SHA256SUMS.txt)
 
 单击卡面，走进插画或照片里的世界。去雨夜的唱片店放一张黑胶，或在工作室的红沙发上抱一会儿小乌贼。五个世界都可以直接在网页试玩。拖动画面转动镜头，WASD 或方向键走动，E 互动。
+
+## 让画中人一起出发
+
+网页可以直接试玩。在卡册点「角色」可导入 `.pswactor` 文件，左右拖动看造型，取名后点「一起出发」。要恢复原来的伙伴，点「跟随每张卡的原角色」。你的角色选择留在当前设备，联机时不会把模型发给对方。
+
+制作新角色用 Windows x64 创作版。在「角色 → 用图片生成」里，自愿下载一次约 12 GB 的模型与便携环境，请预留 24 GB 磁盘空间。本版先检查默认 NVIDIA 显卡的显存（约 12 GB）、算力（7.5 及以上）和驱动（580 及以上）。已实测 RTX 4090，通过初筛的其他设备仍可能受可用显存限制。制作时保留启动窗口，暂时离开面板后可从「角色」查看进度。
+
+- 有设定图时，选择「人物设定图」，使用纯色背景、完整全身、睁眼正面、双臂和身体之间留空的单人插画。生成、修复五官和绑定在本机完成。
+- 只有场景插画时，先选「场景插画」并预览。确认后，你的 Codex 会在线绘制主角的全身设定，使用你的绘图额度。随后在本机制作。新世界建好后也可以继续用这张卡面。
+- 做好的角色可「导出」，再到网页导入。原图、设定图和制作文件留在该电脑的游戏数据目录。模型效果受画面、遮挡和硬件影响。
 
 ## 邀请一位朋友
 
@@ -32,6 +42,6 @@
 - 创作在你自己的电脑上启动，游戏不需要你的密码或 API 密钥。启动任务只使用固定发布包和对应的 SHA-256，不包含选图或聊天内容。
 - 点「连接我的 Codex」会请求账号累计用量来展示星尘。跳过同步也可以从 1 Block 开始。
 - 选中的插画和创作描述会交给你登录的 Codex 在线处理，使用你自己的额度。游戏会把当前房间与可用动作提供给伙伴。请用你有权使用的图片。
-- 这版带已有伙伴进入新空间，不额外购买人物建模服务。只有账号支持内置绘图时才可用文字起稿。
+- 人物建模使用本地 Pixal3D。文字起稿和从场景画设定图需要账号支持 Codex 内置绘图。
 - 进度和存档留在本机，网址试玩与创作版分别保存。清除浏览器数据会影响存档。
 - 软件与素材说明见 [credits.txt](credits.txt)。游戏资源随试玩版提供，未提供单独的素材授权。
